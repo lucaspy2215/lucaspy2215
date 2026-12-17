@@ -10,9 +10,12 @@ Estudante de Análise e Desenvolvimento de Sistemas na Uninassau · Campina Gran
 
 ## Sobre mim
 
-Desenvolvo aplicações web com TypeScript, React e Next.js, e APIs REST com Node.js, Express e MySQL. Meu principal projeto é um sistema de agendamento de laboratórios universitários, com autenticação JWT, perfis de professor e administrador e fluxo de aprovação de reservas.
+Sou desenvolvedor Full Stack em formação e gosto de programar, principalmente de transformar problemas reais em aplicações web úteis. Trabalho com TypeScript, React e Next.js no front-end, e com Node.js, Express e MySQL no back-end.
 
-Também estudo análise de dados e machine learning com Python. Em projetos de equipe, trabalho com branches, Pull Requests e Scrum.
+Gosto de trabalhar em equipe, com Scrum, branches e Pull Requests, e de aprender novas tecnologias.
+
+Busco uma oportunidade de estágio ou vaga júnior para contribuir com o time e evoluir como desenvolvedor.
+
 
 ## Projetos em destaque
 
