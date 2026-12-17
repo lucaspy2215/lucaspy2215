@@ -5,7 +5,6 @@
 Estudante de Análise e Desenvolvimento de Sistemas na Uninassau · Campina Grande, PB
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/lucas-rocha-de-farias-88b837364/)
-[![E-mail](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:lucasrocha2022r@gmail.com)
 
 > **Disponível para estágio ou vaga júnior em desenvolvimento de software.**
 
